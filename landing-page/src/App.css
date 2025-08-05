@@ -1,4 +1,4 @@
-#root {
+/*#root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -40,3 +40,47 @@
 .read-the-docs {
   color: #888;
 }
+*/
+
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:5px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo{
+  font:20px;
+  font-size:50px;
+  font-weight: bold;
+  color:#090909;
+  align-items:center
+}
+
+.nav-items{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+html, body, #root {
+    height : 100%;
+    margin :0;
+    padding :0;
+  }
+
+ 
+.main-background{
+  background-Image: url('./assets/backimage.jpg');
+  background-Size: 'cover';
+    background-Repeat: 'no-repeat';
+    background-Position: 'center';
+    height: '100vh';
+    color: 'white'; 
+    padding: '2rem';
+  }
+
+  
